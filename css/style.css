@@ -355,6 +355,18 @@ p { margin: 0 0 1em; }
 .annonsbild img { width: 100%; transition: transform 0.3s ease; }
 .annonsbild:hover img { transform: scale(1.01); }
 
+/* Erbjudandebild (t.ex. julerbjudande) */
+.erbjudandebild {
+  display: block;
+  max-width: 28rem;
+  margin: 1.5rem auto 0;
+  border-radius: var(--radie);
+  overflow: hidden;
+}
+.erbjudandebild img { width: 100%; height: auto; display: block; }
+.erbjudande-topp { padding-bottom: 0; }
+.erbjudande-topp .erbjudandebild { margin-top: 0; }
+
 /* SHR-märke */
 .sigill {
   display: flex;
