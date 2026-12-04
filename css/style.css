@@ -195,6 +195,20 @@ p { margin: 0 0 1em; }
   font-size: 0.95rem;
 }
 .prislista .pris { white-space: nowrap; text-align: right; }
+.prislista .gammalt-pris {
+  display: block;
+  color: var(--text-dampad);
+  font-size: 0.88rem;
+  text-decoration: line-through;
+}
+.skarmlasartext {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
 .prislista .tid {
   display: block;
   color: var(--text-dampad);
@@ -278,7 +292,7 @@ p { margin: 0 0 1em; }
   .hjalte { padding: 6.5rem 0 5.5rem; }
 }
 @media (min-width: 64rem) {
-  .kortgrupp { grid-template-columns: repeat(4, 1fr); }
+  .kortgrupp { grid-template-columns: repeat(3, 1fr); }
 }
 
 /* ---------- Bilder ---------- */
